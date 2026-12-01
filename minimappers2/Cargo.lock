@@ -427,9 +427,9 @@ dependencies = [
 
 [[package]]
 name = "ethnum"
-version = "1.5.0"
+version = "1.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b90ca2580b73ab6a1f724b76ca11ab632df820fd6040c336200d2c1df7b3c82c"
+checksum = "40404c3f5f511ec4da6fe866ddf6a717c309fdbb69fbbad7b0f3edab8f2e835f"
 
 [[package]]
 name = "fallible-streaming-iterator"
@@ -810,7 +810,7 @@ dependencies = [
 
 [[package]]
 name = "minimap2"
-version = "0.1.23+minimap2.2.28"
+version = "0.1.32+minimap2.2.31"
 dependencies = [
  "libc",
  "minimap2-sys",
@@ -819,7 +819,7 @@ dependencies = [
 
 [[package]]
 name = "minimap2-sys"
-version = "0.1.21+minimap2.2.28"
+version = "0.1.31+minimap2.2.31"
 dependencies = [
  "cc",
  "libz-sys",
@@ -884,9 +884,9 @@ dependencies = [
 
 [[package]]
 name = "needletail"
-version = "0.6.1"
+version = "0.7.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "de3de09e373770238e3d30eb1a9f09f4754134d0ef354d0570bc1203d2517257"
+checksum = "e7006e7818634c2f9d91cf2a763eb4c8b85389a817b814384c9ccccc951cd086"
 dependencies = [
  "buffer-redux",
  "bytecount",
