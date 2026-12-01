@@ -1,6 +1,6 @@
 [package]
 name = "minimap2"
-version = "0.1.31+minimap2.2.31"
+version = "0.1.32+minimap2.2.31"
 edition = "2024"
 authors = ["Joseph Guhlin <joseph.guhlin@gmail.com>"]
 license = "MIT OR Apache-2.0"

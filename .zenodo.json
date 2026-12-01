@@ -1,0 +1,27 @@
+{
+  "title": "Minimap2-rs: Rust bindings for Minimap2",
+  "upload_type": "software",
+  "description": "Rust bindings for the Minimap2 sequence aligner: the minimap2 crate (idiomatic Rust API), minimap2-sys (low-level FFI bindings) and minimappers2 (Python bindings).",
+  "creators": [
+    {
+      "name": "Guhlin, Joseph",
+      "orcid": "0000-0003-3264-7178",
+      "affiliation": "Genomics Aotearoa, Department of Biochemistry, University of Otago, Dunedin, New Zealand"
+    }
+  ],
+  "contributors": [
+    { "name": "Munro, Rory", "type": "Other" },
+    { "name": "Teyssier, Noam", "type": "Other" },
+    { "name": "Harrington, Eoghan", "type": "Other" },
+    { "name": "Hauser, Andreas", "type": "Other" },
+    { "name": "Patro, Rob", "type": "Other" },
+    { "name": "De Coster, Wouter", "type": "Other" },
+    { "name": "Kamath, Govinda", "type": "Other" },
+    { "name": "Gregory, Thomas", "type": "Other" },
+    { "name": "Hall, Michael", "type": "Other" },
+    { "name": "Sims, Sam", "type": "Other" },
+    { "name": "Jackman, Shaun", "type": "Other" }
+  ],
+  "license": "MIT",
+  "keywords": ["Rust", "genomics", "sequence alignment", "minimap2", "long reads", "language binding"]
+}
